@@ -2,6 +2,8 @@
 
 A minimal Node.js example showing how to scrape local business leads from Google Maps using the [Local Google Maps Lead Scraper](https://apify.com/piotrv1001/local-google-maps-lead-scraper) Apify actor. This example does **not** implement a scraper from scratch — it calls the existing actor through the official `apify-client` SDK and prints the results.
 
+![Google Maps leads scraper results](./google_maps_leads_results.png)
+
 ## What this example does
 
 - Initializes the Apify client with your API token

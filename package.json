@@ -1,0 +1,22 @@
+{
+  "name": "google-maps-leads-scraper-nodejs-example",
+  "version": "1.0.0",
+  "description": "Node.js example showing how to scrape Google Maps leads using the Local Google Maps Lead Scraper Apify actor.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "google-maps",
+    "lead-generation",
+    "web-scraping",
+    "apify",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "apify-client": "^2.9.0",
+    "dotenv": "^16.4.5"
+  }
+}

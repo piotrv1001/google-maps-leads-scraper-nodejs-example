@@ -1,0 +1,140 @@
+[
+  {
+    "searchQuery": "dentists in Warsaw",
+    "businessName": "Warsaw Dental Center",
+    "category": "Dental clinic",
+    "rating": 4.8,
+    "reviewCount": 541,
+    "address": "Aleje Jerozolimskie, Warsaw, Poland",
+    "phone": "+48 22 542 18 04",
+    "website": "https://warsawdentalcenter.pl/",
+    "domain": "warsawdentalcenter.pl",
+    "googleMapsUrl": "https://www.google.com/maps/place/Warsaw+Dental+Center/",
+    "placeId": "ChIJN1t_tDeuEmsRUsoyG83frY4",
+    "cid": "1234567890",
+    "latitude": 52.2387485,
+    "longitude": 21.0246285,
+    "businessStatus": "open",
+    "websiteEnrichment": {
+      "title": "Warsaw Dental Center — Premium Dental Clinic",
+      "metaDescription": "Comprehensive dental services in central Warsaw with a team of specialists.",
+      "emails": ["info@warsawdentalcenter.pl"],
+      "phones": ["+48 22 542 18 04"],
+      "socialLinks": {
+        "facebook": ["https://facebook.com/warsawdentalcenter"],
+        "instagram": ["https://instagram.com/warsawdentalcenter"],
+        "twitter": [],
+        "linkedin": [],
+        "youtube": [],
+        "tiktok": [],
+        "other": []
+      },
+      "contactPageUrl": "https://warsawdentalcenter.pl/contact",
+      "aboutPageUrl": "https://warsawdentalcenter.pl/about",
+      "hasContactForm": true,
+      "detectedTechnologies": ["wordpress", "google-tag-manager"]
+    },
+    "leadSignals": {
+      "hasWebsite": true,
+      "hasPhone": true,
+      "hasEmail": true,
+      "hasSocialLinks": true,
+      "hasManyReviews": true
+    },
+    "leadScore": 80,
+    "leadScoreReason": "Has website; Has phone number; Email found; Has social links; Has meaningful review volume",
+    "ai": {
+      "businessSummary": "Highly-rated dental clinic in central Warsaw with strong online reputation.",
+      "idealCustomerFit": "medium",
+      "pitchAngle": "Boost your already excellent reputation with stronger local SEO.",
+      "painPoints": ["No contact form on homepage", "Limited social engagement"],
+      "recommendedOffer": "Google Business Profile optimization"
+    }
+  },
+  {
+    "searchQuery": "dentists in Warsaw",
+    "businessName": "Smile Studio Mokotów",
+    "category": "Dental clinic",
+    "rating": 4.6,
+    "reviewCount": 187,
+    "address": "ul. Puławska 145, Warsaw, Poland",
+    "phone": "+48 22 100 22 33",
+    "website": "https://smilestudio-mokotow.pl/",
+    "domain": "smilestudio-mokotow.pl",
+    "googleMapsUrl": "https://www.google.com/maps/place/Smile+Studio+Mokotow/",
+    "placeId": "ChIJK2t_aDeuEmsRUsoyG83frQ1",
+    "cid": "9876543210",
+    "latitude": 52.1934211,
+    "longitude": 21.0244512,
+    "businessStatus": "open",
+    "websiteEnrichment": {
+      "title": "Smile Studio Mokotów — Modern Dentistry",
+      "metaDescription": "Family-friendly dental practice in Mokotów district.",
+      "emails": ["kontakt@smilestudio-mokotow.pl"],
+      "phones": ["+48 22 100 22 33"],
+      "socialLinks": {
+        "facebook": ["https://facebook.com/smilestudiomokotow"],
+        "instagram": [],
+        "twitter": [],
+        "linkedin": [],
+        "youtube": [],
+        "tiktok": [],
+        "other": []
+      },
+      "contactPageUrl": "https://smilestudio-mokotow.pl/kontakt",
+      "aboutPageUrl": null,
+      "hasContactForm": false,
+      "detectedTechnologies": ["wix"]
+    },
+    "leadSignals": {
+      "hasWebsite": true,
+      "hasPhone": true,
+      "hasEmail": true,
+      "hasSocialLinks": true,
+      "hasManyReviews": true
+    },
+    "leadScore": 75,
+    "leadScoreReason": "Has website; Has phone number; Email found; Has social links; Has meaningful review volume",
+    "ai": {
+      "businessSummary": "Mid-sized dental practice with a basic Wix website and limited social presence.",
+      "idealCustomerFit": "high",
+      "pitchAngle": "Upgrade their Wix site to a modern conversion-focused design with online booking.",
+      "painPoints": ["No contact form", "Outdated website builder", "Single social channel"],
+      "recommendedOffer": "Website redesign + online appointment booking"
+    }
+  },
+  {
+    "searchQuery": "dentists in Warsaw",
+    "businessName": "Praga Dental Praxis",
+    "category": "Dentist",
+    "rating": 4.3,
+    "reviewCount": 42,
+    "address": "ul. Targowa 28, Warsaw, Poland",
+    "phone": "+48 22 818 55 21",
+    "website": null,
+    "domain": null,
+    "googleMapsUrl": "https://www.google.com/maps/place/Praga+Dental+Praxis/",
+    "placeId": "ChIJP9t_tDeuEmsRUsoyG83frZ7",
+    "cid": "5544332211",
+    "latitude": 52.2543098,
+    "longitude": 21.0344123,
+    "businessStatus": "open",
+    "websiteEnrichment": null,
+    "leadSignals": {
+      "hasWebsite": false,
+      "hasPhone": true,
+      "hasEmail": false,
+      "hasSocialLinks": false,
+      "hasManyReviews": false
+    },
+    "leadScore": 25,
+    "leadScoreReason": "Has phone number; No website detected",
+    "ai": {
+      "businessSummary": "Small Praga-district dental practice with no online presence beyond Google Maps.",
+      "idealCustomerFit": "high",
+      "pitchAngle": "Help them establish a basic online presence — they have zero web footprint.",
+      "painPoints": ["No website", "No email", "No social media", "Low review count"],
+      "recommendedOffer": "Starter website + Google Business Profile setup"
+    }
+  }
+]
